@@ -1,1 +1,17 @@
-{}
+{
+  "missing:ime_gold": {
+    "since": 1796052645.435813,
+    "alerted": false,
+    "label": "قیمت «سپرده شمش طلا» در پیام‌ها نیست"
+  },
+  "missing:ime_coin": {
+    "since": 1796052645.435813,
+    "alerted": false,
+    "label": "قیمت «سپرده سکه» در پیام‌ها نیست"
+  },
+  "missing:ime_silver": {
+    "since": 1796052645.435813,
+    "alerted": false,
+    "label": "قیمت «سپرده نقره» در پیام‌ها نیست"
+  }
+}
